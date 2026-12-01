@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 560">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#fff0f5"/><stop offset=".55" stop-color="#f4d9eb"/><stop offset="1" stop-color="#fff0d8"/></linearGradient><linearGradient id="gold" x2="1" y2="1"><stop stop-color="#d92722"/><stop offset=".48" stop-color="#ff8b13"/><stop offset="1" stop-color="#f5c51b"/></linearGradient><linearGradient id="swoosh" x2="1"><stop stop-color="#c91d2d"/><stop offset=".55" stop-color="#f05b24"/><stop offset="1" stop-color="#ffce36"/></linearGradient></defs>
+<rect x="8" y="8" width="544" height="544" rx="28" fill="url(#bg)"/>
+<path d="M8 8h250C145 33 68 83 8 178Z" fill="url(#gold)" opacity=".95"/><path d="M8 8h340C208 30 90 84 8 135Z" fill="#f8a4c5" opacity=".48"/><path d="M552 552H340c88-22 158-66 212-140Z" fill="url(#gold)" opacity=".9"/>
+<text x="274" y="330" text-anchor="middle" font-family="Georgia,serif" font-size="270" letter-spacing="-35" fill="url(#gold)">ED</text>
+<path d="M82 306C164 208 298 221 470 170c-47 71-143 111-259 147-46 14-88 27-113 48" fill="none" stroke="url(#swoosh)" stroke-width="7" stroke-linecap="round"/>
+<path d="M390 124v42m-21-21h42m-34-13 26 26m0-26-26 26M91 315v31m-15-15h30" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+<text x="280" y="430" text-anchor="middle" font-family="Georgia,serif" font-size="43" letter-spacing="7" fill="url(#gold)">Ella's Drive</text><path d="M70 416h82m256 0h82" stroke="url(#gold)" stroke-width="3"/>
+</svg>
